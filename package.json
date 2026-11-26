@@ -1,6 +1,6 @@
 {
   "name": "soundify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Soundify — player de música com visual elegante",
   "main": "electron/main.cjs",
   "author": {
@@ -51,6 +51,9 @@
       "electron/**/*",
       "build/icon.png",
       "package.json"
+    ],
+    "extraResources": [
+      { "from": ".env", "to": ".env" }
     ],
     "win": {
       "target": "nsis",

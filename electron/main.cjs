@@ -2,7 +2,11 @@ const { app, BrowserWindow, ipcMain, dialog, shell, nativeTheme } = require("ele
 nativeTheme.themeSource = "dark";
 const path = require("path");
 const fs = require("fs");
-require("dotenv").config();
+// Em produção, o .env é copiado para resources/ via extraResources
+const envPath = app.isPackaged
+  ? path.join(process.resourcesPath, ".env")
+  : path.join(__dirname, "..", ".env");
+require("dotenv").config({ path: envPath });
 
 const spotify = require("./spotify.cjs");
 const youtube = require("./youtube.cjs");
