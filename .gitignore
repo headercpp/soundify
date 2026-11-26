@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+.env
+.vite/
+*.log
+
+# Desenvolvimento local
+soundify-video/
+soundify.mp4
+scratch-icons.html
+scratch-render.cjs
