@@ -39,24 +39,6 @@ npm run dev
 
 Sobe o Vite em `http://localhost:5173` e abre a janela Electron.
 
-### Configurar Spotify (opcional, mas recomendado)
-
-Sem isso o catálogo Spotify fica offline (músicas locais continuam tocando).
-
-1. Entre em https://developer.spotify.com/dashboard e faça login
-2. **Create app** → nome/descrição qualquer
-3. **Redirect URI**: `http://localhost:5173/callback` (não é usado, mas o painel exige)
-4. **APIs used**: marque **Web API**
-5. Copie o **Client ID** e o **Client Secret**
-6. Crie `.env` na raiz:
-
-```
-SPOTIFY_CLIENT_ID=cole_aqui
-SPOTIFY_CLIENT_SECRET=cole_aqui
-```
-
-Usa o fluxo *Client Credentials* — nenhum usuário precisa logar na conta.
-
 ## Build do instalador
 
 ```powershell
